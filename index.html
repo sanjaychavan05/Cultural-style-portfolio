@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjay Chavan — Full Stack Developer</title>
+  <meta name="description" content="Sanjay Chavan is a Full Stack Developer and Computer Science Engineer passionate about building scalable software solutions." />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Montserrat:wght@300;400;500;600;700&family=EB+Garamond:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">SC</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-socials">
+        <a href="https://github.com/sanjaychavan05" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sanjay-prakash-chavan-7105082ab" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="mandala-bg">
+      <svg class="mandala-svg" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(300,300)" opacity="0.18" fill="none" stroke="#3D1C02" stroke-width="1.2">
+          <circle r="50"/><circle r="100"/><circle r="150"/><circle r="200"/><circle r="250"/>
+          <circle r="280"/>
+          <g>
+            <ellipse rx="22" ry="55" transform="rotate(0)  translate(0,-100)"/>
+            <ellipse rx="22" ry="55" transform="rotate(45) translate(0,-100)"/>
+            <ellipse rx="22" ry="55" transform="rotate(90) translate(0,-100)"/>
+            <ellipse rx="22" ry="55" transform="rotate(135) translate(0,-100)"/>
+            <ellipse rx="22" ry="55" transform="rotate(180) translate(0,-100)"/>
+            <ellipse rx="22" ry="55" transform="rotate(225) translate(0,-100)"/>
+            <ellipse rx="22" ry="55" transform="rotate(270) translate(0,-100)"/>
+            <ellipse rx="22" ry="55" transform="rotate(315) translate(0,-100)"/>
+          </g>
+          <g>
+            <ellipse rx="18" ry="65" transform="rotate(22.5) translate(0,-160)"/>
+            <ellipse rx="18" ry="65" transform="rotate(67.5) translate(0,-160)"/>
+            <ellipse rx="18" ry="65" transform="rotate(112.5) translate(0,-160)"/>
+            <ellipse rx="18" ry="65" transform="rotate(157.5) translate(0,-160)"/>
+            <ellipse rx="18" ry="65" transform="rotate(202.5) translate(0,-160)"/>
+            <ellipse rx="18" ry="65" transform="rotate(247.5) translate(0,-160)"/>
+            <ellipse rx="18" ry="65" transform="rotate(292.5) translate(0,-160)"/>
+            <ellipse rx="18" ry="65" transform="rotate(337.5) translate(0,-160)"/>
+          </g>
+          <g stroke-width="0.8">
+            <line x1="0" y1="-50" x2="0" y2="-280"/>
+            <line x1="0" y1="-50" x2="0" y2="-280" transform="rotate(45)"/>
+            <line x1="0" y1="-50" x2="0" y2="-280" transform="rotate(90)"/>
+            <line x1="0" y1="-50" x2="0" y2="-280" transform="rotate(135)"/>
+            <line x1="0" y1="-50" x2="0" y2="-280" transform="rotate(180)"/>
+            <line x1="0" y1="-50" x2="0" y2="-280" transform="rotate(225)"/>
+            <line x1="0" y1="-50" x2="0" y2="-280" transform="rotate(270)"/>
+            <line x1="0" y1="-50" x2="0" y2="-280" transform="rotate(315)"/>
+          </g>
+          <g fill="#3D1C02" opacity="0.5">
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="translate(0,-210)"/>
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="rotate(45) translate(0,-210)"/>
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="rotate(90) translate(0,-210)"/>
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="rotate(135) translate(0,-210)"/>
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="rotate(180) translate(0,-210)"/>
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="rotate(225) translate(0,-210)"/>
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="rotate(270) translate(0,-210)"/>
+            <polygon points="0,-5 5,0 0,5 -5,0" transform="rotate(315) translate(0,-210)"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Full Stack Developer &amp; CS Engineer</p>
+      <h1 class="hero-name">SANJAY<br>CHAVAN</h1>
+      <p class="hero-desc">Building scalable software solutions and solving real-world problems through code. Currently crafting React interfaces at KodNest, Bengaluru.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="Sanjay_Chavan_Resume.pdf" class="btn-secondary" download>Download Resume</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span>FULL STACK DEVELOPER</span>
+      <span>&#9670;</span>
+      <span>REACT.JS</span>
+      <span>&#9670;</span>
+      <span>NODE.JS</span>
+      <span>&#9670;</span>
+      <span>JAVA</span>
+      <span>&#9670;</span>
+      <span>ORACLE CERTIFIED</span>
+      <span>&#9670;</span>
+      <span>AWS CERTIFIED</span>
+      <span>&#9670;</span>
+      <span>FULL STACK DEVELOPER</span>
+      <span>&#9670;</span>
+      <span>REACT.JS</span>
+      <span>&#9670;</span>
+      <span>NODE.JS</span>
+      <span>&#9670;</span>
+      <span>JAVA</span>
+      <span>&#9670;</span>
+      <span>ORACLE CERTIFIED</span>
+      <span>&#9670;</span>
+      <span>AWS CERTIFIED</span>
+      <span>&#9670;</span>
+    </div>
+  </div>
+  <div class="border-ornament"></div>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-image-col">
+        <div class="keyboard-wrapper">
+          <canvas id="keyboardCanvas"></canvas>
+          <p class="keyboard-hint">Move mouse · Click keys</p>
+        </div>
+      </div>
+
+      <div class="about-text-col">
+
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">WHO AM I?</h2>
+        <p class="about-body">
+          I'm a Computer Science Engineering student at Angadi Institute of Technology, Belagavi. A passionate builder at heart — I love creating software that makes a real difference.
+        </p>
+        <p class="about-body">
+          Code Bharat Hackathon 2025 Runner-up. Oracle Cloud AI certified. Always interested in collaborations, interesting problems, and conversations about code, design, and everything in between.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">7+</span>
+            <span class="stat-lbl">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">5+</span>
+            <span class="stat-lbl">Certifications</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-lbl">Internships</span>
+          </div>
+        </div>
+        <div class="about-socials">
+          <a href="https://github.com/sanjaychavan05" target="_blank" class="social-icon-btn"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/sanjay-prakash-chavan-7105082ab" target="_blank" class="social-icon-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:sanjaychavan487652@gmail.com" class="social-icon-btn"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="border-ornament dark"></div>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills-section dark-section" id="skills">
+    <div class="section-header-center">
+      <p class="section-label light">My Expertise</p>
+      <h2 class="section-title light">SKILLS</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Languages</h3>
+        <div class="skill-tags">
+          <span class="tag">Java</span>
+          <span class="tag">Python</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Frontend</h3>
+        <div class="skill-tags">
+          <span class="tag">React.js</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Backend</h3>
+        <div class="skill-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Databases</h3>
+        <div class="skill-tags">
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">MongoDB</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Cloud &amp; DevOps</h3>
+        <div class="skill-tags">
+          <span class="tag">AWS</span>
+          <span class="tag">Google Cloud</span>
+          <span class="tag">Oracle Cloud</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Tools</h3>
+        <div class="skill-tags">
+          <span class="tag">VS Code</span>
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="border-ornament"></div>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects-section" id="projects">
+    <div class="section-header-center">
+      <p class="section-label">My Work</p>
+      <h2 class="section-title">PROJECTS</h2>
+      <p class="section-sub">Handcrafted solutions to real-world problems</p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-card-inner">
+          <div class="project-num">01</div>
+          <h3 class="project-title">Job Notification Tracker</h3>
+          <p class="project-desc">Automated job notification system that alerts users about new job opportunities based on their preferences via web scraping and automation.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Web Scraping</span>
+            <span>Automation</span>
+          </div>
+          <a href="https://github.com/sanjaychavan05/Job-Notification-Tracker" target="_blank" class="project-link">
+            View Source <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-inner">
+          <div class="project-num">02</div>
+          <h3 class="project-title">AI Resume Builder</h3>
+          <p class="project-desc">AI-powered resume builder that helps users create professional resumes with intelligent suggestions and real-time preview capabilities.</p>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>AI/ML</span>
+            <span>Node.js</span>
+          </div>
+          <a href="https://github.com/sanjaychavan05/AI-Resume-Builder" target="_blank" class="project-link">
+            View Source <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-inner">
+          <div class="project-num">03</div>
+          <h3 class="project-title">Placement Readiness Platform</h3>
+          <p class="project-desc">Comprehensive placement management system for colleges to manage job postings, student applications, and placement statistics.</p>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>Express</span>
+          </div>
+          <a href="https://github.com/sanjaychavan05/Placement-Readiness-Platform" target="_blank" class="project-link">
+            View Source <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-inner">
+          <div class="project-num">04</div>
+          <h3 class="project-title">Driver Drowsiness Detection</h3>
+          <p class="project-desc">Real-time driver drowsiness detection system using Eye Aspect Ratio (EAR) from facial landmarks to prevent road accidents.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>OpenCV</span>
+            <span>dlib</span>
+            <span>pygame</span>
+          </div>
+          <a href="https://github.com/sanjaychavan05/DriverDrowsinessDetection" target="_blank" class="project-link">
+            View Source <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="border-ornament dark"></div>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section class="experience-section dark-section" id="experience">
+    <div class="section-header-center">
+      <p class="section-label light">Career Path</p>
+      <h2 class="section-title light">EXPERIENCE</h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3 class="timeline-role">Java Full Stack Intern</h3>
+            <span class="timeline-period">Feb 2026 – Present</span>
+          </div>
+          <p class="timeline-company">KodNest, Bengaluru</p>
+          <p class="timeline-desc">Working on Java full-stack development, building robust REST APIs and responsive web applications using modern Java frameworks and React.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3 class="timeline-role">Campus Ambassador</h3>
+            <span class="timeline-period">Jan 2025 – Present</span>
+          </div>
+          <p class="timeline-company">GlowLogics Solutions &amp; LetsUpgrade</p>
+          <p class="timeline-desc">Promoted tech initiatives and organized campus events. Fostered a collaborative tech community among students to drive innovation.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3 class="timeline-role">Virtual Software Engineer Intern</h3>
+            <span class="timeline-period">Nov 2025</span>
+          </div>
+          <p class="timeline-company">JPMorgan Chase &amp; Co. (Forage)</p>
+          <p class="timeline-desc">Worked on Kafka integration, REST API design, and backend development best practices in a simulated enterprise environment.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="education-block">
+      <p class="section-label light" style="text-align:center; margin-top: 4rem;">Education</p>
+      <h2 class="section-title light" style="text-align:center;">ACADEMIC JOURNEY</h2>
+      <div class="edu-cards">
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>B.E. Computer Science</h3>
+          <p>Angadi Institute of Technology &amp; Management (AITM)</p>
+          <p class="edu-detail">Belagavi, Karnataka · 2022–2026 · CGPA: 7.31</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <h3>Higher Secondary Education</h3>
+          <p>Jawahar Navodaya Vidyalaya (JNV)</p>
+          <p class="edu-detail">Shivamogga, Karnataka</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="border-ornament"></div>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section class="achievements-section" id="achievements">
+    <div class="section-header-center">
+      <p class="section-label">Recognition</p>
+      <h2 class="section-title">ACHIEVEMENTS</h2>
+      <p class="section-sub">Certifications, awards, and recognitions</p>
+    </div>
+    <div class="achievements-grid">
+
+      <div class="achievement-card featured">
+        <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+        <h3>Hackathon Runner-up</h3>
+        <p>Code Bharat Hackathon 2025 — IIIT Dharwad. Developed "InsightMail", an AI-powered enterprise email intelligence platform.</p>
+        <span class="ach-badge">3rd Place</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="ach-icon"><i class="fas fa-cloud"></i></div>
+        <h3>Oracle Cloud AI Certified</h3>
+        <p>Oracle Cloud Infrastructure 2025 AI Foundations Associate Certification.</p>
+        <span class="ach-badge">Oracle</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="ach-icon"><i class="fab fa-aws"></i></div>
+        <h3>AWS Cloud Practitioner</h3>
+        <p>AWS Cloud Practitioner Certification 2025, validating cloud fundamentals expertise.</p>
+        <span class="ach-badge">AWS</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="ach-icon"><i class="fab fa-google"></i></div>
+        <h3>Google Cloud Gen AI</h3>
+        <p>Google Cloud Generative AI Certificate 2025 — expertise in modern AI tools and cloud solutions.</p>
+        <span class="ach-badge">Google</span>
+      </div>
+
+      <div class="achievement-card">
+        <div class="ach-icon"><i class="fab fa-microsoft"></i></div>
+        <h3>Microsoft AI Skills</h3>
+        <p>Microsoft AI Skills Challenge Certified 2025 — demonstrating proficiency in Microsoft AI ecosystem.</p>
+        <span class="ach-badge">Microsoft</span>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="border-ornament dark"></div>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact-section dark-section" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <p class="section-label light">Get In Touch</p>
+        <h2 class="section-title light">LET'S CONNECT</h2>
+        <p class="contact-desc">I'm always open to discussing new projects, interesting ideas, or opportunities to be part of something great.</p>
+        <div class="contact-links">
+          <a href="mailto:sanjaychavan487652@gmail.com" class="contact-link-item">
+            <i class="fas fa-envelope"></i>
+            <span>sanjaychavan487652@gmail.com</span>
+          </a>
+          <a href="https://github.com/sanjaychavan05" target="_blank" class="contact-link-item">
+            <i class="fab fa-github"></i>
+            <span>github.com/sanjaychavan05</span>
+          </a>
+          <a href="https://www.linkedin.com/in/sanjay-prakash-chavan-7105082ab" target="_blank" class="contact-link-item">
+            <i class="fab fa-linkedin-in"></i>
+            <span>linkedin.com/in/sanjay-prakash-chavan</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-logo">SC</div>
+        <p class="footer-tagline">Full Stack Developer &amp; CS Engineer crafting scalable solutions for real-world problems.</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Certifications</h4>
+        <ul>
+          <li><a href="#achievements">Oracle Cloud AI</a></li>
+          <li><a href="#achievements">AWS Cloud</a></li>
+          <li><a href="#achievements">Google Cloud</a></li>
+          <li><a href="#achievements">Microsoft AI</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Connect</h4>
+        <ul>
+          <li><a href="mailto:sanjaychavan487652@gmail.com">Email</a></li>
+          <li><a href="https://github.com/sanjaychavan05" target="_blank">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/sanjay-prakash-chavan-7105082ab" target="_blank">LinkedIn</a></li>
+          <li><a href="Sanjay_Chavan_Resume.pdf" download>Resume</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-mandala">
+      <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(200,200)" opacity="0.1" fill="none" stroke="#E8D5B5" stroke-width="1">
+          <circle r="50"/><circle r="100"/><circle r="150"/><circle r="190"/>
+          <ellipse rx="15" ry="40" transform="rotate(0)  translate(0,-90)"/>
+          <ellipse rx="15" ry="40" transform="rotate(45) translate(0,-90)"/>
+          <ellipse rx="15" ry="40" transform="rotate(90) translate(0,-90)"/>
+          <ellipse rx="15" ry="40" transform="rotate(135) translate(0,-90)"/>
+          <ellipse rx="15" ry="40" transform="rotate(180) translate(0,-90)"/>
+          <ellipse rx="15" ry="40" transform="rotate(225) translate(0,-90)"/>
+          <ellipse rx="15" ry="40" transform="rotate(270) translate(0,-90)"/>
+          <ellipse rx="15" ry="40" transform="rotate(315) translate(0,-90)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026, <strong>Sanjay Chavan</strong>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
